@@ -13,6 +13,7 @@
     "generate:item-index": "node scripts/generate-item-hash-index.mjs",
     "generate:badges": "node scripts/generate-badges.mjs",
     "generate:profile-activities": "node scripts/generate-profile-activities.mjs",
+    "generate:recap-activities": "node scripts/generate-recap-activities.mjs",
     "generate:all-loot": "node scripts/generate-all-loot.mjs",
     "generate:god-rolls": "node scripts/generate-weapon-god-rolls.mjs",
     "generate:aegis-rolls": "node scripts/generate-weapon-aegis-rolls.mjs",

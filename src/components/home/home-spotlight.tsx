@@ -9,7 +9,83 @@ import { getTitleEntry, loadTriumphCatalog } from "@/lib/triumphs/load";
 
 const TAG = "border px-1.5 py-0.5 font-display text-[10.5px] uppercase tracking-[0.14em] bg-void/60";
 
-/** Spotlight: the current update (Monument of Triumph), the set bonuses guide and loot search. */
+const RECAP_GOLD = "#e3c15a";
+const yearStyle = {
+  background: `linear-gradient(180deg,#fff 35%,${RECAP_GOLD} 100%)`,
+  WebkitBackgroundClip: "text",
+  color: "transparent",
+} as const;
+
+/** Full-width invitation to the yearly recap, above the Spotlight cards. */
+function RecapBanner() {
+  const tags = (
+    <span className="flex gap-1.5">
+      <span className={`${TAG} border-[#e8c860]/60 text-[#e8c860]`}>New</span>
+      <span className={`${TAG} border-white/30 text-[#c7cad0]`}>Year in review</span>
+    </span>
+  );
+  const title = (size: string) => (
+    <span className="flex items-end gap-3 sm:gap-4">
+      <span className={`font-display font-semibold leading-[0.9] ${size}`} style={yearStyle}>
+        2026
+      </span>
+      <span className="pb-1 font-display text-xl font-semibold uppercase leading-[1.02] tracking-[0.05em] text-bone sm:text-[26px]">
+        Your year
+        <br />
+        in Destiny
+      </span>
+    </span>
+  );
+  const pitch = "Hours played, favorites, moments of the year and seals, ready to share.";
+  const cta = (
+    <span
+      className="inline-flex min-h-[44px] items-center justify-center gap-2.5 px-5 font-display text-sm uppercase tracking-[0.16em] whitespace-nowrap text-void transition group-hover:brightness-110"
+      style={{ background: RECAP_GOLD }}
+    >
+      See your recap →
+    </span>
+  );
+  return (
+    <Link
+      href="/recap/2026"
+      className="group relative mb-3 block overflow-hidden border border-[#e3c15a]/55 bg-void transition hover:border-[#e3c15a]"
+    >
+      {/* Mobile: the sphere's lit edge as a strip, then the copy and a full-width button. */}
+      <span className="block sm:hidden">
+        <span className="relative block h-[78px]">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src="/images/banners/recap-2026-banner-mobile.webp" alt="" aria-hidden className="absolute inset-0 h-full w-full object-cover" />
+          <span aria-hidden className="absolute inset-0 bg-[linear-gradient(0deg,#0b0d10_0,rgba(11,13,16,0.05)_75%)]" />
+        </span>
+        <span className="relative -mt-2 flex flex-col px-4 pb-4">
+          {tags}
+          <span className="mt-2">{title("text-[52px]")}</span>
+          <span className="mt-2.5 text-[13px] leading-[1.35] text-[#c7cad0]">{pitch}</span>
+          <span className="mt-3.5 flex [&>span]:w-full">{cta}</span>
+        </span>
+      </span>
+      {/* Desktop: one 132 px band, copy on the left, pitch and button on the right. */}
+      <span className="relative hidden h-[132px] items-center justify-between gap-6 px-7 sm:flex">
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img src="/images/banners/recap-2026-banner.webp" alt="" aria-hidden className="absolute inset-0 h-full w-full object-cover" />
+        <span
+          aria-hidden
+          className="absolute inset-0 bg-[linear-gradient(90deg,#0b0d10_0,rgba(11,13,16,0.88)_24%,rgba(11,13,16,0.25)_46%,rgba(11,13,16,0.25)_58%,rgba(11,13,16,0.9)_78%,#0b0d10_100%)]"
+        />
+        <span className="relative flex flex-col">
+          {tags}
+          <span className="mt-2">{title("text-[72px]")}</span>
+        </span>
+        <span className="relative flex items-center gap-[22px]">
+          <span className="hidden max-w-[280px] text-right text-sm leading-[1.4] text-[#c7cad0] lg:block">{pitch}</span>
+          {cta}
+        </span>
+      </span>
+    </Link>
+  );
+}
+
+/** Spotlight: the yearly recap banner, the current update (Monument of Triumph), the set bonuses guide and loot search. */
 export async function HomeSpotlight() {
   const [data, catalog] = await Promise.all([resolveMonumentOfTriumph(), loadTriumphCatalog()]);
   const title = getTitleEntry(catalog, MONUMENT_OF_TRIUMPH_HUB.titleSlug);
@@ -26,6 +102,7 @@ export async function HomeSpotlight() {
       <div className="mb-3.5 flex items-baseline justify-between gap-3 border-b border-white/[0.14] pb-2.5">
         <h2 className="text-2xl font-semibold uppercase tracking-[0.06em] text-bone">Spotlight</h2>
       </div>
+      <RecapBanner />
       <div className="grid gap-3 lg:grid-cols-[2fr_1fr]">
         <Link
           href={`/activities/${MONUMENT_OF_TRIUMPH_HUB.slug}`}
