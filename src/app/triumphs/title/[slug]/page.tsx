@@ -24,7 +24,8 @@ type TitlePageProps = {
   params: Promise<{ slug: string }>;
 };
 
-export const revalidate = 3600;
+// Catalog data is read from disk and only changes with a deploy: no timed regeneration.
+export const revalidate = false;
 
 // Render each page on its first visit, then serve it from the cache.
 export function generateStaticParams() {

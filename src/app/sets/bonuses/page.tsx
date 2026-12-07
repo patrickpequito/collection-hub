@@ -15,7 +15,8 @@ export const metadata: Metadata = pageMetadata(
   "Find Destiny 2 armor sets by set bonus effect and see which ones you can wear today.",
 );
 
-export const revalidate = 3600;
+// Catalog data is read from disk and only changes with a deploy: no timed regeneration.
+export const revalidate = false;
 
 export default async function SetBonusesPage() {
   const [sets, allItemHrefs] = await Promise.all([loadBonusGuideSets(), buildCollectibleHrefByItemHash("/sets/bonuses")]);

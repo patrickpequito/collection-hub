@@ -10,7 +10,8 @@ import {
   loadShaderItems,
 } from "@/lib/shaders/group-shaders";
 
-export const revalidate = 3600;
+// Catalog data is read from disk and only changes with a deploy: no timed regeneration.
+export const revalidate = false;
 
 export const metadata: Metadata = pageMetadata(
   "/shaders",

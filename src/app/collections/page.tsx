@@ -9,7 +9,8 @@ import { isBungieOAuthConfigured } from "@/lib/env";
 import { PAGE_HEADERS } from "@/lib/page-headers";
 import { pickReferenced } from "@/lib/pick-referenced";
 
-export const revalidate = 3600;
+// Catalog data is read from disk and only changes with a deploy: no timed regeneration.
+export const revalidate = false;
 
 export const metadata: Metadata = pageMetadata(
   "/collections",

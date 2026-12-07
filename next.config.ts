@@ -28,6 +28,13 @@ const nextConfig: NextConfig = {
   // and the raids & dungeons hub moved from /rad-loot to /activities.
   async redirects() {
     return [
+      // Share text and share images print "d2collector.site/recap": send it to the current
+      // year's recap (temporary, so it can point to the next year later).
+      {
+        source: "/recap",
+        destination: "/recap/2026",
+        permanent: false,
+      },
       {
         source: "/pve-activities",
         destination: "/activities#playlists",

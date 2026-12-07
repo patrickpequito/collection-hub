@@ -13,7 +13,8 @@ export const metadata: Metadata = pageMetadata(
   "Every Destiny 2 exotic weapon and armor piece with where it drops and catalyst status.",
 );
 
-export const revalidate = 3600;
+// Catalog data is read from disk and only changes with a deploy: no timed regeneration.
+export const revalidate = false;
 
 export default async function ExoticsPage() {
   const data = await loadExoticsPageData();

@@ -1,7 +1,8 @@
 import { NextResponse } from "next/server";
 import { loadAllLootFacets } from "@/lib/all-loot/search";
 
-export const revalidate = 3600;
+// Catalog data is read from disk and only changes with a deploy: no timed regeneration.
+export const revalidate = false;
 
 export async function GET() {
   try {

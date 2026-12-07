@@ -8,7 +8,8 @@ import { RECAP_YEARS } from "@/lib/recap/years";
 import { pageMetadata } from "@/lib/seo";
 
 export const dynamicParams = false;
-export const revalidate = 3600;
+// Catalog data is read from disk and only changes with a deploy: no timed regeneration.
+export const revalidate = false;
 
 export function generateStaticParams() {
   return RECAP_YEARS.map((year) => ({ year: String(year) }));

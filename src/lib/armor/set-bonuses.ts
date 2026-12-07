@@ -20,7 +20,9 @@ async function readArmorSetBonusCatalog(): Promise<ArmorSetBonusCatalog> {
 export const loadArmorSetBonusCatalog = unstable_cache(
   readArmorSetBonusCatalog,
   ["armor-set-bonus-catalog-v2"],
-  { revalidate: 60 * 60 },
+  // Read from disk, so it only changes with a deploy. A timed revalidate here made every
+  // page using it (thousands of armor pages included) regenerate hourly.
+  { revalidate: false },
 );
 
 export function resolveEquipableItemSetHash(

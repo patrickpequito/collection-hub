@@ -13,7 +13,8 @@ export const metadata: Metadata = pageMetadata(
   "Every Destiny 2 title and triumph category, with your progress and the closest titles to finish.",
 );
 
-export const revalidate = 3600;
+// Catalog data is read from disk and only changes with a deploy: no timed regeneration.
+export const revalidate = false;
 
 export default async function TriumphsPage() {
   const catalog = await loadTriumphCatalog();

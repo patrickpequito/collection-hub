@@ -14,7 +14,8 @@ export const metadata: Metadata = pageMetadata(
   "Every Destiny 2 armor set by activity, expansion and season, with what you own and what you're missing.",
 );
 
-export const revalidate = 3600;
+// Catalog data is read from disk and only changes with a deploy: no timed regeneration.
+export const revalidate = false;
 
 export default async function SetsPage() {
   const { sets } = await loadArmorSetCollection();

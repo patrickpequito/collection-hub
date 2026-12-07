@@ -21,11 +21,14 @@ type WeaponPageProps = {
   params: Promise<{ slug: string }>;
 };
 
-// Each weapon page is rendered on its first visit, then served from the cache until
-// the next deploy (catalog data only changes with a deploy). `?from=` is read on the
-// client by the back button so it doesn't make the page dynamic.
-export function generateStaticParams() {
-  return [];
+// Every weapon page is prerendered at build time and served as a static file: crawlers
+// walking thousands of item pages used to burn function CPU on each first visit after a
+// deploy. `?from=` is read on the client by the back button so it doesn't make the page dynamic.
+export async function generateStaticParams() {
+  const catalog = await loadAllLootCatalog();
+  return catalog.items
+    .filter((item) => item.type === "Weapon" && item.slug)
+    .map((item) => ({ slug: item.slug! }));
 }
 
 export async function generateMetadata({

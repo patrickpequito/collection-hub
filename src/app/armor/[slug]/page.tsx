@@ -23,9 +23,12 @@ type ArmorPageProps = {
   params: Promise<{ slug: string }>;
 };
 
-// Rendered on first visit, then cached until the next deploy (see the weapon page).
-export function generateStaticParams() {
-  return [];
+// Every armor page is prerendered at build time (see the weapon page).
+export async function generateStaticParams() {
+  const catalog = await loadAllLootCatalog();
+  return catalog.items
+    .filter((item) => item.type === "Armor" && item.slug)
+    .map((item) => ({ slug: item.slug! }));
 }
 
 export async function generateMetadata({

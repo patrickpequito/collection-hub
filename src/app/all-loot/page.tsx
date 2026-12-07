@@ -7,7 +7,8 @@ import { SectionPageLayout } from "@/components/section-page-layout";
 import { isBungieOAuthConfigured } from "@/lib/env";
 import { PAGE_HEADERS } from "@/lib/page-headers";
 
-export const revalidate = 3600;
+// Catalog data is read from disk and only changes with a deploy: no timed regeneration.
+export const revalidate = false;
 
 export const metadata: Metadata = pageMetadata(
   "/all-loot",
