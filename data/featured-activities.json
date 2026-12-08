@@ -1,32 +1,32 @@
 {
-  "generatedAt": "2026-12-03T16:35:44.945Z",
-  "weekIndex": 25,
-  "weekStart": "2026-12-01T17:00:00.000Z",
-  "weekEnd": "2026-12-08T17:00:00.000Z",
+  "generatedAt": "2026-12-08T21:24:44.001Z",
+  "weekIndex": 26,
+  "weekStart": "2026-12-08T17:00:00.000Z",
+  "weekEnd": "2026-12-15T17:00:00.000Z",
   "featuredRaids": [
-    "crotas-end",
-    "deep-stone-crypt"
+    "salvations-edge",
+    "vault-of-glass"
   ],
   "featuredDungeons": [
-    "spire-of-the-watcher",
-    "sundered-doctrine"
+    "ghosts-of-the-deep",
+    "the-shattered-throne"
   ],
   "featuredNightmareHunts": [
     {
-      "name": "Despair",
-      "boss": "Nightmare of Crota, Son of Oryx",
-      "image": "/img/destiny_content/pgcr/nightmare_hunt_despair.jpg"
+      "name": "Isolation",
+      "boss": "Nightmare of Taniks, the Scarred",
+      "image": "/img/destiny_content/pgcr/nightmare_hunt_isolation.jpg"
     },
     {
-      "name": "Fear",
-      "boss": "Nightmare of Phogoth",
-      "image": "/img/destiny_content/pgcr/nightmare_hunt_fear.jpg"
+      "name": "Pride",
+      "boss": "Nightmare of Skolas, Kell of Kells",
+      "image": "/img/destiny_content/pgcr/nightmare_hunt_pride.jpg"
     },
     {
-      "name": "Rage",
-      "boss": "Nightmare of Dominus Ghaul",
-      "image": "/img/destiny_content/pgcr/nightmare_hunt_rage.jpg"
+      "name": "Servitude",
+      "boss": "Nightmare of Zydron, Gate Lord",
+      "image": "/img/destiny_content/pgcr/nightmare_hunt_servitude.jpg"
     }
   ],
-  "rotationWeeks": 26
+  "rotationWeeks": 27
 }
