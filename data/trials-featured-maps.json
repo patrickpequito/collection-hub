@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-04T23:38:54.087Z",
-  "weekIndex": 25,
-  "weekStart": "2026-12-04T17:00:00.000Z",
-  "weekEnd": "2026-12-08T17:00:00.000Z",
+  "generatedAt": "2026-12-12T08:36:23.961Z",
+  "weekIndex": 26,
+  "weekStart": "2026-12-11T17:00:00.000Z",
+  "weekEnd": "2026-12-15T17:00:00.000Z",
   "maps": [
     "Javelin-4",
-    "The Dead Cliffs",
-    "Twilight Gap"
+    "Wormhaven",
+    "The Cauldron"
   ],
   "source": "rotation"
 }
