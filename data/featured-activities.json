@@ -1,32 +1,32 @@
 {
-  "generatedAt": "2026-12-16T04:21:42.658Z",
-  "weekIndex": 27,
-  "weekStart": "2026-12-15T17:00:00.000Z",
-  "weekEnd": "2026-12-22T17:00:00.000Z",
+  "generatedAt": "2026-12-22T21:52:45.694Z",
+  "weekIndex": 28,
+  "weekStart": "2026-12-22T17:00:00.000Z",
+  "weekEnd": "2026-12-29T17:00:00.000Z",
   "featuredRaids": [
-    "last-wish",
-    "vow-of-the-disciple"
+    "garden-of-salvation",
+    "kings-fall"
   ],
   "featuredDungeons": [
-    "warlords-ruin",
-    "pit-of-heresy"
+    "vespers-host",
+    "prophecy"
   ],
   "featuredNightmareHunts": [
     {
-      "name": "Insanity",
-      "boss": "Nightmare of the Fanatic",
-      "image": "/img/destiny_content/pgcr/nightmare_hunt_insanity.jpg"
+      "name": "Fear",
+      "boss": "Nightmare of Phogoth",
+      "image": "/img/destiny_content/pgcr/nightmare_hunt_fear.jpg"
     },
     {
-      "name": "Anguish",
-      "boss": "Nightmare of Omnigul",
-      "image": "/img/destiny_content/pgcr/nightmare_hunt_anguish.jpg"
+      "name": "Isolation",
+      "boss": "Nightmare of Taniks, the Scarred",
+      "image": "/img/destiny_content/pgcr/nightmare_hunt_isolation.jpg"
     },
     {
-      "name": "Despair",
-      "boss": "Nightmare of Crota, Son of Oryx",
-      "image": "/img/destiny_content/pgcr/nightmare_hunt_despair.jpg"
+      "name": "Rage",
+      "boss": "Nightmare of Dominus Ghaul",
+      "image": "/img/destiny_content/pgcr/nightmare_hunt_rage.jpg"
     }
   ],
-  "rotationWeeks": 28
+  "rotationWeeks": 29
 }
