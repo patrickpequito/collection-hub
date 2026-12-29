@@ -1,32 +1,32 @@
 {
-  "generatedAt": "2026-12-22T21:52:45.694Z",
-  "weekIndex": 28,
-  "weekStart": "2026-12-22T17:00:00.000Z",
-  "weekEnd": "2026-12-29T17:00:00.000Z",
+  "generatedAt": "2026-12-29T17:18:29.144Z",
+  "weekIndex": 29,
+  "weekStart": "2026-12-29T17:00:00.000Z",
+  "weekEnd": "2027-01-05T17:00:00.000Z",
   "featuredRaids": [
-    "garden-of-salvation",
-    "kings-fall"
+    "deep-stone-crypt",
+    "root-of-nightmares"
   ],
   "featuredDungeons": [
-    "vespers-host",
-    "prophecy"
+    "sundered-doctrine",
+    "grasp-of-avarice"
   ],
   "featuredNightmareHunts": [
     {
-      "name": "Fear",
-      "boss": "Nightmare of Phogoth",
-      "image": "/img/destiny_content/pgcr/nightmare_hunt_fear.jpg"
+      "name": "Anguish",
+      "boss": "Nightmare of Omnigul",
+      "image": "/img/destiny_content/pgcr/nightmare_hunt_anguish.jpg"
     },
     {
-      "name": "Isolation",
-      "boss": "Nightmare of Taniks, the Scarred",
-      "image": "/img/destiny_content/pgcr/nightmare_hunt_isolation.jpg"
+      "name": "Pride",
+      "boss": "Nightmare of Skolas, Kell of Kells",
+      "image": "/img/destiny_content/pgcr/nightmare_hunt_pride.jpg"
     },
     {
-      "name": "Rage",
-      "boss": "Nightmare of Dominus Ghaul",
-      "image": "/img/destiny_content/pgcr/nightmare_hunt_rage.jpg"
+      "name": "Servitude",
+      "boss": "Nightmare of Zydron, Gate Lord",
+      "image": "/img/destiny_content/pgcr/nightmare_hunt_servitude.jpg"
     }
   ],
-  "rotationWeeks": 29
+  "rotationWeeks": 30
 }
